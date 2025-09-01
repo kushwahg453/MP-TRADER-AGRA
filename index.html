@@ -1,0 +1,1200 @@
+<html lang="en"><head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            MP Trader - Premium Eco-Friendly Cleaning Solutions | Agra
+        </title>
+        <link rel="icon" href="logo.png" type="image/x-icon">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+        <style>
+            :root {
+                --primary: #ffd700;
+                --secondary: #2c3e50;
+                --accent: #25d366;
+                --text: #4a4a4a;
+                --gradient-bg: linear-gradient(
+                    135deg,
+                    #2c3e50 0%,
+                    #1e2a38 100%
+                );
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: "Poppins", sans-serif;
+            }
+
+            body {
+                line-height: 1.6;
+                color: var(--text);
+            }
+
+            header {
+                background: #fff;
+                padding: 1rem 5%;
+                box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+                position: fixed;
+                width: 100%;
+                top: 0;
+                z-index: 1000;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .logo {
+                font-size: 1.8rem;
+                color: var(--secondary);
+                font-weight: 700;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .logo img {
+                width: 50px;
+            }
+
+            .hero {
+                background:
+                    linear-gradient(
+                        rgba(44, 62, 80, 0.9),
+                        rgba(44, 62, 80, 0.9)
+                    ),
+                    url("Industrial-Housekeeping.png") center/cover;
+                height: 83vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                color: white;
+                margin-top: 76px;
+            }
+
+            .hero-content {
+                max-width: 800px;
+                padding: 2rem;
+            }
+
+            .hero h1 {
+                font-size: 3.5rem;
+                margin-bottom: 1.5rem;
+                line-height: 1.2;
+            }
+
+            section {
+                padding: 6rem 5%;
+                scroll-margin-top: 76px;
+            }
+
+            h2 {
+                font-size: 2.5rem;
+                margin-bottom: 3rem;
+                position: relative;
+                display: inline-block;
+            }
+
+            h2::after {
+                content: "";
+                position: absolute;
+                bottom: -10px;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 60px;
+                height: 4px;
+                background: var(--primary);
+            }
+
+            .about {
+                background: #f8f9fa;
+            }
+
+            .mission {
+                background: var(--secondary);
+                color: white;
+            }
+
+            .products-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 2.5rem;
+                margin-top: 3rem;
+            }
+
+            .product-card {
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+                transition: transform 0.3s ease;
+                text-align: left;
+            }
+
+            .product-card:hover {
+                transform: translateY(-10px);
+            }
+
+            .product-icon {
+                font-size: 2.5rem;
+                color: var(--primary);
+                margin-bottom: 1.5rem;
+            }
+
+            .contact {
+                background:
+                    linear-gradient(
+                        rgba(44, 62, 80, 0.9),
+                        rgba(44, 62, 80, 0.9)
+                    ),
+                    url("map-bg.jpg") center/cover;
+                color: white;
+                text-align: left;
+            }
+
+            .contact-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 3rem;
+                margin-top: 2rem;
+            }
+
+            .contact-card {
+                background: rgba(255, 255, 255, 0.1);
+                padding: 2rem;
+                border-radius: 10px;
+                backdrop-filter: blur(5px);
+            }
+
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                margin-top: 8px;
+                gap: 8px;
+                padding: 12px 28px;
+                background: var(--accent);
+                color: white;
+                border-radius: 50px;
+                text-decoration: none;
+                font-weight: 500;
+                transition: transform 0.3s ease;
+            }
+
+            .btn:hover {
+                transform: translateY(-2px);
+            }
+
+            .whatsapp-btn {
+                position: fixed;
+                bottom: 30px;
+                right: 30px;
+                height: 60px;
+                width: 60px;
+                background: var(--accent);
+                color: white;
+                padding: 1.2rem;
+                border-radius: 50%;
+                font-size: 1.8rem;
+                text-decoration: none;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+                transition: transform 0.3s ease;
+            }
+
+            .whatsapp-btn:hover {
+                transform: scale(1.1);
+            }
+
+            .feature {
+                text-align: center;
+                padding: 4rem 5%;
+                background: #fff;
+            }
+
+            .feature-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 3rem;
+                margin-top: 3rem;
+            }
+
+            .feature-item {
+                padding: 2rem;
+            }
+
+            .feature-icon {
+                font-size: 2.5rem;
+                color: var(--primary);
+                margin-bottom: 1rem;
+            }
+
+            /* New Styles for View All Products */
+            .view-all-btn {
+                background: var(--primary);
+                color: white;
+                padding: 12px 30px;
+                border: none;
+                border-radius: 25px;
+                /* cursor: pointer; */
+                font-weight: 500;
+                transition: all 0.3s ease;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin: 20px 0;
+            }
+
+            .floating {
+                position: fixed;
+                top: 10vh; /* Position at the top */
+                right: 20px; /* Position at the left */
+                box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+                transform: scale(1.1);
+                z-index: 1000; /* Ensure it stays on top of other content */
+            }
+
+            .view-all-btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+            }
+
+            .product-grid-full {
+                display: none;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 2rem;
+                animation: fadeIn 0.5s ease forwards;
+            }
+
+            @keyframes fadeIn {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            .product-card-full {
+                background: white;
+                border-radius: 15px;
+                padding: 1.5rem;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+                transition: transform 0.3s ease;
+                border: 1px solid #eee;
+            }
+
+            .product-card-full:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            }
+
+            .product-image {
+                width: 100%;
+                height: 200px;
+                object-fit: contain;
+                border-radius: 8px;
+                margin-bottom: 1rem;
+            }
+
+            .product-card-full {
+                padding: 1rem;
+                min-height: auto;
+            }
+
+            .product-image {
+                height: 150px;
+                margin-bottom: 0.5rem;
+            }
+
+            .product-card-full h3 {
+                font-size: 1.1rem;
+                margin: 0.5rem 0;
+            }
+
+            .product-card-full p {
+                font-size: 0.9rem;
+                line-height: 1.4;
+                margin-bottom: 0.8rem;
+            }
+
+            .product-code {
+                font-size: 0.8rem;
+                color: var(--primary);
+                margin: 0.3rem 0;
+            }
+
+            .category-heading {
+                grid-column: 1 / -1;
+                font-size: 1.4rem;
+                margin: 2rem 0 1rem;
+                padding-bottom: 0.5rem;
+                border-bottom: 2px solid var(--primary);
+            }
+
+            .btn {
+                padding: 8px 20px;
+                font-size: 0.9rem;
+            }
+
+            .video-card {
+                position: relative;
+                background: #ffffff;
+                border-radius: 12px;
+                overflow: hidden;
+                cursor: pointer;
+                height: 280px; /* Match product card height */
+                min-height: 280px;
+                box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+                transition: transform 0.3s ease;
+            }
+
+            .video-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .product-video {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: none;
+            }
+
+            .video-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                background: rgba(255, 255, 255, 0.95);
+                color: var(--secondary);
+                text-align: center;
+                padding: 1.5rem;
+                border: 2px solid var(--primary);
+            }
+
+            .video-overlay i {
+                font-size: 2.5rem;
+                color: var(--accent);
+                margin-bottom: 1rem;
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            }
+
+            .video-overlay h3 {
+                font-size: 1.3rem;
+                margin-bottom: 0.5rem;
+                color: var(--secondary);
+            }
+
+            .video-overlay p {
+                font-size: 0.9rem;
+                color: var(--text);
+                opacity: 0.9;
+            }
+
+            .video-card.playing .video-overlay {
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                pointer-events: none;
+            }
+
+            .video-card.playing .product-video {
+                display: block;
+            }
+
+            .subcategory {
+                grid-column: 1 / -1;
+                font-size: 1.2rem;
+                margin: 1.5rem 0 0.5rem;
+                color: var(--secondary);
+                border-left: 4px solid var(--primary);
+                padding-left: 1rem;
+                font-weight: 600;
+            }
+
+            /* Professional Chemicals Group Style */
+            .chemicals-group {
+                position: relative;
+                border-radius: 12px;
+                overflow: hidden;
+            }
+
+            .group-image {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                filter: grayscale(20%);
+            }
+
+            .chemicals-list {
+                padding: 1.5rem;
+                background: rgba(255, 255, 255, 0.95);
+            }
+
+            .chemical-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+
+            .chemical-item {
+                padding: 1rem;
+                background: #f8f9fa;
+                border-radius: 8px;
+                border-left: 3px solid var(--primary);
+            }
+
+            .chemical-name {
+                display: block;
+                font-weight: 600;
+                color: var(--secondary);
+                margin-bottom: 0.3rem;
+            }
+
+            .chemical-code {
+                font-size: 0.85rem;
+                color: var(--text);
+                opacity: 0.8;
+            }
+
+            .chemical-cta {
+                margin-top: 1.5rem;
+                width: 100%;
+                justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <img src="logo.png" alt="MP Traders Logo">
+                MP Trader Agra
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Premium House-keeping Supplies</h1>
+                <p class="lead">
+                    Agra's Largest Provider of F&amp;B Packaging and Cleaning
+                    Solutions Since 2020
+                </p>
+                <a href="#contact" class="btn">
+                    <i class="fas fa-phone-alt"></i> Get Instant Quote
+                </a>
+            </div>
+        </section>
+
+        <section class="about">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <p class="lead-text">
+                    With 19+ years of expertise, MP Traders is revolutionizing
+                    cleaning standards across India through innovative,
+                    environmentally responsible solutions.
+                </p>
+
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-leaf feature-icon"></i>
+                        <h3>Eco-Friendly</h3>
+                        <p>
+                            Biodegradable formulas with minimal environmental
+                            impact
+                        </p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-rupee-sign feature-icon"></i>
+                        <h3>Cost Effective</h3>
+                        <p>Premium quality at competitive market prices</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-industry feature-icon"></i>
+                        <h3>Industrial Grade</h3>
+                        <p>
+                            Professional solutions for toughest cleaning
+                            challenges
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mission">
+            <div class="mission-content">
+                <blockquote>
+                    <i class="fas fa-quote-left"></i>
+                    "A customer is the most important visitor on our premises.
+                    We are dependent on him. He is not an interruption of our
+                    work - he is the purpose of it."
+                    <cite>- Our Mission</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2>Our Products</h2>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <i class="fas fa-broom product-icon"></i>
+                    <h3>Housekeeping Solutions</h3>
+                    <p>Professional cleaning chemicals and tools</p>
+                </div>
+                <div class="product-card">
+                    <i class="fas fa-industry product-icon"></i>
+                    <h3>Industrial Solutions</h3>
+                    <p>Commercial-grade maintenance chemicals</p>
+                </div>
+                <div class="product-card">
+                    <i class="fas fa-utensils product-icon"></i>
+                    <h3>F&amp;B Packaging</h3>
+                    <p>Eco-friendly disposable food service items</p>
+                </div>
+            </div>
+
+            <button class="view-all-btn floating" id="viewAllButton" onclick="toggleProducts()">Hide Products</button>
+
+            <div class="product-grid-full" id="fullProductGrid" style="display: grid;">
+                <!-- I. Housekeeping & Cleaning Solutions -->
+                <h3 class="category-heading">
+                    Housekeeping &amp; Cleaning Solutions
+                </h3>
+
+                <!-- A. Bathroom & Toilet Care -->
+                <h4 class="subcategory">Bathroom &amp; Toilet Care</h4>
+                <div class="product-card-full">
+                    <img src="bathroom-cleaner.png" alt="Bathroom Cleaner" class="product-image">
+                    <h3>Bathroom Cleaner</h3>
+                    <div class="product-code">Code: 242</div>
+                    <p>
+                        Acidic formula effective on tiles, drains, and HVAC
+                        systems.
+                    </p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="toilet-cleaner.png" alt="Toilet Bowl Cleaner" class="product-image">
+                    <h3>Toilet Bowl Cleaner</h3>
+                    <div class="product-code">Code: 241</div>
+                    <p>Removes rust, germs, and mineral stains.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="toilet-roll.png" alt="Toilet Roll 10-in-1" class="product-image">
+                    <h3>Toilet Roll 10-in-1</h3>
+                    <div class="product-code">Codes: 22/263</div>
+                    <p>Bulk, commercial-grade toilet paper.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- B. Floor & Surface Care -->
+                <h4 class="subcategory">Floor &amp; Surface Care</h4>
+                <div class="product-card-full">
+                    <img src="floor-cleaner.png" alt="Premium Floor Cleaner" class="product-image">
+                    <h3>Premium Floor Cleaner</h3>
+                    <div class="product-code">Code: 237-240</div>
+                    <p>Safe for marble, epoxy, and wooden floors.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="steel-cleaner.png" alt="Stainless Steel Cleaner" class="product-image">
+                    <h3>Stainless Steel Cleaner</h3>
+                    <div class="product-code">Code: 255</div>
+                    <p>Industrial-grade solution for appliances.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="lizol.png" alt="Lizol Disinfectant" class="product-image">
+                    <h3>Lizol Disinfectant</h3>
+                    <div class="product-code">Code: 260-261</div>
+                    <p>Available in 1L/5L packs for commercial hygiene.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="phenyl.jpg" alt="White &amp; Black Phenyl" class="product-image">
+                    <h3>White &amp; Black Phenyl</h3>
+                    <p>Powerful disinfectants for varied floor types.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="metal-polish.png" alt="Brasso/Mansion Metal Polish" class="product-image">
+                    <h3>Brasso/Mansion Metal Polish</h3>
+                    <div class="product-code">Codes: 116/117</div>
+                    <p>Restores shine to brass, copper, and steel surfaces.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- C. Cleaning Tools & Accessories -->
+                <h4 class="subcategory">Cleaning Tools &amp; Accessories</h4>
+                <div class="product-card-full">
+                    <img src="broom.png" alt="Hard/Soft Broom" class="product-image">
+                    <h3>Hard Broom / Soft Broom</h3>
+                    <div class="product-code">Codes: 210-211</div>
+                    <p>Durable for indoor and outdoor use.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="dust-control-mop.png" alt="Dust Control Mop" class="product-image">
+                    <h3>Dust Control Mop</h3>
+                    <p>Heavy-duty mop for dust control in large areas</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="bucket.png" alt="Bucket" class="product-image">
+                    <h3>Bucket / Mug</h3>
+                    <p>Durable buckets for cleaning and storage</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <div class="product-card-full">
+                    <img src="duster.png" alt="Duster" class="product-image">
+                    <h3>Duster</h3>
+                    <p>High-quality dusters for effective cleaning</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <div class="product-card-full">
+                    <img src="microfiber-cloth.png" alt="Microfiber Cloths" class="product-image">
+                    <h3>Microfiber Cloths</h3>
+                    <div class="product-code">Code: 212</div>
+                    <p>Reusable, lint-free for dusting and polishing.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="toilet-brush.png" alt="Toilet Brush &amp; Dust Pan Set" class="product-image">
+                    <h3>Toilet Brush &amp; Dust Pan Set</h3>
+                    <div class="product-code">Code: 213</div>
+                    <p>Heavy-duty tools for restroom maintenance.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="feather-brush.png" alt="Feather Brush" class="product-image">
+                    <h3>Feather Brush</h3>
+                    <div class="product-code">Code: 214</div>
+                    <p>Gentle cleaning for delicate surfaces.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="glass-wiper.png" alt="Glass Wiper" class="product-image">
+                    <h3>Glass Wiper</h3>
+                    <p>Provides streak‑free cleaning for windows/mirrors.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="wet-mop.png" alt="Wet Mop Set" class="product-image">
+                    <h3>Wet Mop Set / Refil</h3>
+                    <div class="product-code">Code: 40</div>
+                    <p>Commercial‑grade wet mop for efficient cleaning.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="spray-bottle.png" alt="Spray Bottles" class="product-image">
+                    <h3>Spray Bottles</h3>
+                    <p>
+                        Durable, refillable containers for cleaning solutions.
+                    </p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <!-- <div class="product-card-full">
+                    <img
+                        src="scrub-pads.png"
+                        alt="Steel Wool / Green Scrub Pads"
+                        class="product-image"
+                    />
+                    <h3>Steel Wool / Green Scrub Pads</h3>
+                    <div class="product-code">Codes: 215-216/270</div>
+                    <p>For removing stubborn grime and heavy‑duty scrubbing.</p>
+                    <a href="https://wa.me/919220383052" class="btn"
+                        ><i class="fab fa-whatsapp"></i> Enquire Now</a
+                    >
+                </div> -->
+
+                <!-- D. Air & Odor Control -->
+                <h4 class="subcategory">Air &amp; Odor Control</h4>
+                <div class="product-card-full">
+                    <img src="air-freshener.png" alt="Air Freshener" class="product-image">
+                    <h3>Air Freshener</h3>
+                    <div class="product-code">Code: 250-253</div>
+                    <p>Eco‑friendly, water‑based fragrances.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="urinal-cubes.png" alt="Odor‑Control Urinal Cubes" class="product-image">
+                    <h3>Odor‑Control Urinal Cubes</h3>
+                    <p>Long‑lasting deodorizer for restrooms.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- E. Disinfectants & Sanitizers -->
+                <!-- <h4 class="subcategory">Disinfectants & Sanitizers</h4>
+                <div class="product-card-full">
+                    <img
+                        src="fena-powder.png"
+                        alt="Fena Powder"
+                        class="product-image"
+                    />
+                    <h3>Fena Powder</h3>
+                    <p>Heavy‑duty sanitizing powder for industrial cleaning.</p>
+                    <a href="https://wa.me/919220383052" class="btn"
+                        ><i class="fab fa-whatsapp"></i> Enquire Now</a
+                    >
+                </div> -->
+
+                <!-- II. Industrial & Kitchen Solutions -->
+                <h3 class="category-heading">Industrial &amp; Kitchen Solutions</h3>
+
+                <!-- A. Kitchen Chemicals -->
+                <h4 class="subcategory">Kitchen Chemicals</h4>
+                <div class="product-card-full">
+                    <img src="dishwash-liquid.png" alt="Dishwash Liquid" class="product-image">
+                    <h3>Dishwash Liquid</h3>
+                    <div class="product-code">Code: 244</div>
+                    <p>Grease‑fighting formula for utensils and equipment.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="chimney-oven-cleaner.png" alt="Chimney &amp; Oven Cleaner" class="product-image">
+                    <h3>Chimney &amp; Oven Cleaner</h3>
+                    <div class="product-code">Code: 245</div>
+                    <p>Alkaline solution for effective grease removal.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="suma-grill.png" alt="Suma Grill Degreaser" class="product-image">
+                    <h3>Suma Grill Degreaser</h3>
+                    <div class="product-code">Code: 34</div>
+                    <p>Heavy‑duty degreaser ideal for kitchen equipment.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="all-purpose-degreaser.png" alt="All‑Purpose Degreaser" class="product-image">
+                    <h3>All‑Purpose Degreaser</h3>
+                    <div class="product-code">Code: 141</div>
+                    <p>
+                        Non‑corrosive cleaning solution for floors and
+                        machinery.
+                    </p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="pril-detergent.png" alt="Pril Detergent (425 ML)" class="product-image">
+                    <h3>Pril Detergent (425 ML)</h3>
+                    <p>Specialized for tough kitchen stains.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- B. Kitchen Tools & Consumables -->
+                <h4 class="subcategory">Kitchen Tools &amp; Consumables</h4>
+                <div class="product-card-full">
+                    <img src="bamboo-chopsticks.png" alt="Bamboo Chopsticks / 6&quot; Skewers" class="product-image">
+                    <h3>Bamboo Chopsticks / 6" Skewers</h3>
+                    <div class="product-code">Code: 320</div>
+                    <p>Eco‑friendly disposable utensils.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="cling-film.png" alt="Cling Film / Silver Foil" class="product-image">
+                    <h3>Cling Film / Silver Foil</h3>
+                    <div class="product-code">Code: 321</div>
+                    <p>Food‑grade wraps for storage.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="kfc-glassware.png" alt="KFC Glassware" class="product-image">
+                    <h3>KFC Glassware</h3>
+                    <p>Commercial‑grade drinking glasses.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <!-- <div class="product-card-full">
+                    <img
+                        src="juna.png"
+                        alt="Plastic Juna / Steel Juna"
+                        class="product-image"
+                    />
+                    <h3>Plastic Juna / Steel Juna</h3>
+                    <div class="product-code">Codes: 322-323</div>
+                    <p>Utility bowls for food prep and cleaning.</p>
+                    <a href="https://wa.me/919220383052" class="btn"
+                        ><i class="fab fa-whatsapp"></i> Enquire Now</a
+                    >
+                </div> -->
+                <div class="product-card-full">
+                    <img src="scotch-brite.png" alt="Scotch Brite Pads / Steel Scrubbers" class="product-image">
+                    <h3>Scotch Brite Pads / Steel Scrubbers</h3>
+                    <div class="product-code">Codes: 324-325</div>
+                    <p>Kitchen‑grade scrubbing tools.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- C. Professional Cleaning Chemicals -->
+                <h4 class="subcategory">Professional Cleaning Chemicals</h4>
+                <div class="product-card-full">
+                    <div class="chemicals-group">
+                        <img src="taski-group.png" alt="Taski Chemical Range" class="group-image">
+                        <div class="chemicals-list">
+                            <h3>Taski Professional Range</h3>
+                            <div class="chemical-grid">
+                                <div class="chemical-item">
+                                    <span class="chemical-name">Taski R1-R9 Series</span>
+                                    <span class="chemical-code">Codes: R1 (119), R2 (120), R3 (121), R4
+                                        (122), R5 (123), R6 (124), R7 (125), R9
+                                        (126)</span>
+                                </div>
+                                <div class="chemical-item">
+                                    <span class="chemical-name">Taski D5/D7 Descaler</span>
+                                    <span class="chemical-code">Codes: D5 (130), D7 (127)</span>
+                                </div>
+                                <div class="chemical-item">
+                                    <span class="chemical-name">Taski R20</span>
+                                    <span class="chemical-code">Code: 131</span>
+                                </div>
+                                <div class="chemical-item">
+                                    <span class="chemical-name">Spiral &amp; Spiral HD</span>
+                                    <span class="chemical-code">Codes: 132-133</span>
+                                </div>
+                                <div class="chemical-item">
+                                    <span class="chemical-name">Taski 101/103</span>
+                                    <span class="chemical-code">Codes: 128-129</span>
+                                </div>
+                                <div class="chemical-item">
+                                    <span class="chemical-name">Terranova</span>
+                                    <span class="chemical-code">Code: 135</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/919310471603" class="btn chemical-cta">
+                        <i class="fab fa-whatsapp"></i> Enquire About Taski
+                        Range
+                    </a>
+                </div>
+
+                <!-- III. Food & Beverage Packaging -->
+                <h3 class="category-heading">Food &amp; Beverage Packaging</h3>
+
+                <!-- A. Disposable Utensils & Tableware -->
+                <h4 class="subcategory">Disposable Utensils &amp; Tableware</h4>
+                <div class="product-card-full">
+                    <img src="wooden-cutlery.png" alt="Wooden Spoon &amp; Fork Sets" class="product-image">
+                    <h3>Wooden Spoon &amp; Fork Sets</h3>
+                    <div class="product-code">Code: 410</div>
+                    <p>Sustainable, eco‑friendly cutlery for takeout.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="paper-cups.png" alt="Paper Cups (150ml/200ml/210ml)" class="product-image">
+                    <h3>Paper Cups (150ml/200ml/210ml)</h3>
+                    <div class="product-code">Codes: 412-414</div>
+                    <p>Disposable cups for hot/cold beverages.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="paper-straws.png" alt="Paper Straws (8mm/10mm)" class="product-image">
+                    <h3>Paper Straws (8mm/10mm)</h3>
+                    <div class="product-code">Codes: 311/312</div>
+                    <p>Biodegradable straws.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <div class="product-card-full">
+                    <img src="l-fold-paper.png" alt="L-Fold Paper" class="product-image">
+                    <h3>L-Fold Paper</h3>
+                    <p>High-quality paper for food packaging</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- B. Specialty Packaging -->
+                <h4 class="subcategory">Specialty Packaging</h4>
+                <div class="product-card-full">
+                    <img src="golgappa-dona.png" alt="Golgappa Dona / Chilla Plate" class="product-image">
+                    <h3>Golgappa Dona / Chilla Plate</h3>
+                    <div class="product-code">Codes: 48/49 or 420-421</div>
+                    <p>Ethnic street‑food packaging designed for vendors.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <div class="product-card-full">
+                    <img src="paper-bags.png" alt="Paper Bags" class="product-image">
+                    <h3>Paper/Butchery Bags</h3>
+                    <p>Sturdy bags for food storage</p>
+                    <a href="https://wa.me/919310471603" class="btn">
+                        <i class="fab fa-whatsapp"></i> Enquire Now
+                    </a>
+                </div>
+                <div class="product-card-full">
+                    <img src="custom-boxes.jpg" alt="Custom Printed Packaging Boxes" class="product-image">
+                    <h3>Custom Printed Packaging Boxes</h3>
+                    <p>Branded boxes ideal for snacks and baked goods.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="bio-food-containers.jpg" alt="Biodegradable Food Containers" class="product-image">
+                    <h3>Biodegradable Food Containers</h3>
+                    <p>
+                        Compostable containers for eco‑friendly takeout meals.
+                    </p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="recyclable-bottles.png" alt="Recyclable Beverage Bottles" class="product-image">
+                    <h3>Recyclable Beverage Bottles</h3>
+                    <p>PET bottles for juices and soft drinks.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- IV. Restaurant & Waste Management -->
+                <h3 class="category-heading">Restaurant &amp; Waste Management</h3>
+
+                <!-- A. Waste Management Equipment -->
+                <h4 class="subcategory">Waste Management Equipment</h4>
+                <div class="product-card-full">
+                    <img src="dust-bin.png" alt="Standing Dust Bins (60L/108L)" class="product-image">
+                    <h3>Standing Dust Bins (60L/108L)</h3>
+                    <div class="product-code">Codes: 510-511</div>
+                    <p>Robust bins for commercial use.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="trash-bags.jpg" alt="Heavy‑Duty Trash Bags" class="product-image">
+                    <h3>Heavy‑Duty Trash Bags</h3>
+                    <div class="product-code">Code: 512</div>
+                    <p>Leak‑proof bags for kitchen waste.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="compostable-waste-liners.png" alt="Compostable Waste Liners" class="product-image">
+                    <h3>Compostable Waste Liners</h3>
+                    <p>
+                        Environmentally friendly liners for organic waste
+                        segregation.
+                    </p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="garbage-cans.jpg" alt="Odor‑Control Garbage Cans" class="product-image">
+                    <h3>Odor‑Control Garbage Cans</h3>
+                    <p>Pedal‑operated bins with built‑in filters.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- B. Hygiene & Paper Products -->
+                <h4 class="subcategory">Hygiene &amp; Paper Products</h4>
+                <div class="product-card-full">
+                    <img src="tissue-box.png" alt="Tissue Box (100 Pull)" class="product-image">
+                    <h3>Tissue Box (100 Pull)</h3>
+                    <div class="product-code">Code: 87</div>
+                    <p>Commercial‑grade tissue dispensers.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="hrt-roll.png" alt="HRT Recycled Roll 1.6KG" class="product-image">
+                    <h3>HRT Recycled Roll 1.6KG</h3>
+                    <div class="product-code">Code: 14</div>
+                    <p>Recycled paper rolls for industrial use.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="napkins.jpeg" alt="Napkins" class="product-image">
+                    <h3>Napkins</h3>
+                    <p>Napkin 1 Ply, 2 Ply – Basic sanitary napkins.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="valvet-napkin.png" alt="Valvet Napkin 2‑Ply" class="product-image">
+                    <h3>Valvet Napkin 2‑Ply</h3>
+                    <div class="product-code">Code: 26</div>
+                    <p>Premium napkins for hospitality. 33x33</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- V. Water Treatment & Specialty -->
+                <h3 class="category-heading">Water Treatment &amp; Specialty</h3>
+                <div class="product-card-full">
+                    <img src="cooling-tower-descaler.png" alt="Cooling Tower Descaler" class="product-image">
+                    <h3>Cooling Tower Descaler</h3>
+                    <div class="product-code">Code: 912</div>
+                    <p>
+                        Formulated to remove mineral deposits in HVAC systems.
+                    </p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="biocide.png" alt="Biocide" class="product-image">
+                    <h3>Biocide</h3>
+                    <div class="product-code">Code: 915</div>
+                    <p>Prevents algae in pools and industrial water.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="emeral.png" alt="Emeral 500ML" class="product-image">
+                    <h3>Emeral 500ML</h3>
+                    <p>Advanced water treatment solution.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- VI. Janitorial & Staff Supplies -->
+                <h3 class="category-heading">Janitorial &amp; Staff Supplies</h3>
+
+                <!-- A. Uniform & Protective Gear -->
+                <h4 class="subcategory">Uniform &amp; Protective Gear</h4>
+                <div class="product-card-full">
+                    <img src="chef-caps-apron.png" alt="Chef Caps / Aprons" class="product-image">
+                    <h3>Chef Caps / Aprons</h3>
+                    <p>Essential hygiene gear for kitchen staff.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="latex-gloves.png" alt="Latex Gloves / Hand Gloves" class="product-image">
+                    <h3>Latex Gloves / Hand Gloves</h3>
+                    <p>Protective cleaning gloves.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+                <div class="product-card-full">
+                    <img src="surgical-gloves-hand-wash.png" alt="Surgical Gloves / Hand Wash" class="product-image">
+                    <h3>Surgical Gloves / Hand Wash</h3>
+                    <p>Sanitation products for staff safety.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- B. Cleaning Consumables & Accessories -->
+                <h4 class="subcategory">
+                    Cleaning Consumables &amp; Accessories &amp; others
+                </h4>
+                <div class="product-card-full">
+                    <img src="cleaning-rod.png" alt="Cleaning Rod (Lathi)" class="product-image">
+                    <h3>Cleaning Rod (Lathi)</h3>
+                    <p>Extended‑reach tool for high areas.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <div class="product-card-full">
+                    <img src="buffing-pads.png" alt="Buffing Pads (3M)" class="product-image">
+                    <h3>Buffing Pads (3M)</h3>
+                    <div class="product-code">Code: 112</div>
+                    <p>Professional‑grade pads for floor maintenance.</p>
+                    <a href="https://wa.me/919310471603" class="btn"><i class="fab fa-whatsapp"></i> Enquire Now</a>
+                </div>
+
+                <!-- Video Card -->
+                <!-- <div class="video-card" onclick="playVideo(this)">
+                    <video class="product-video" playsinline="">
+                        <source src="product-demo.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-overlay">
+                        <i class="fas fa-play-circle"></i>
+                        <h3>See Our Products!</h3>
+                        <p>Tap to Discover more of our products</p>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Headquarters</h3>
+                    <p>
+                        8D kanha residency sec-4<br>Opp. canara bank lohamandi road<br>Bodla,
+                        Agra-282007
+                    </p>
+                </div>
+                <div class="contact-card">
+                    <h3><i class="fas fa-phone"></i> Call Us</h3>
+                    <p>+91 9310471603<br>+91 9310455010</p>
+                    <a href="https://wa.me/919310471603" class="btn">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Now
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <h3><i class="fas fa-envelope"></i> Email</h3>
+                    <p>MPTRADERAGRA@GMAIL.COM</p>
+                    <h3 style="margin-top: 6px">
+                        <i class="fas fa-bullseye"></i> Director ---
+                    </h3>
+                    <p>MANISH KUSHWAH</p>
+                </div>
+            </div>
+        </section>
+
+        <a href="https://wa.me/919310471603" class="whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <script>
+            function toggleProducts() {
+                const fullProductGrid =
+                    document.getElementById("fullProductGrid");
+                const toggleButton = document.getElementById("viewAllButton");
+
+                if (fullProductGrid && toggleButton) {
+                    // Toggle product grid visibility
+                    fullProductGrid.style.display =
+                        fullProductGrid.style.display === "none" ||
+                        fullProductGrid.style.display === ""
+                            ? "grid"
+                            : "none";
+
+                    // Toggle floating state of the button
+                    toggleButton.classList.toggle("floating");
+
+                    // Change button text based on floating state
+                    if (toggleButton.classList.contains("floating")) {
+                        toggleButton.textContent = "Hide Products"; // Text when floating
+                    } else {
+                        toggleButton.textContent = "View All Products"; // Text when not floating
+                    }
+                } else {
+                    console.error(
+                        "Element with ID 'fullProductGrid' or 'toggleButton' not found!",
+                    );
+                }
+            }
+
+            function playVideo(card) {
+                const video = card.querySelector("video");
+                if (video.paused) {
+                    card.classList.add("playing");
+                    video.style.display = "block";
+                    video.play();
+                    video.controls = true;
+                } else {
+                    video.pause();
+                    card.classList.remove("playing");
+                    video.controls = false;
+                    video.style.display = "none";
+                }
+
+                // Reset on video end
+                video.addEventListener("ended", () => {
+                    card.classList.remove("playing");
+                    video.controls = false;
+                    video.style.display = "none";
+                });
+
+                // Pause when clicking outside
+                document.addEventListener("click", function outsideClick(e) {
+                    if (!card.contains(e.target)) {
+                        video.pause();
+                        card.classList.remove("playing");
+                        video.controls = false;
+                        video.style.display = "none";
+                        document.removeEventListener("click", outsideClick);
+                    }
+                });
+            }
+        </script>
+    
+
+</body></html>
